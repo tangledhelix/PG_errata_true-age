@@ -13,13 +13,15 @@ This is an [errata report][1] for a [Project Gutenberg][2] EBook.
 [3]: https://www.gutenberg.org/ebooks/76771
 [4]: https://www.pgdp.net/c/project.php?id=projectID61282feb05023
 
-Assigned ID `[errata #xxxxx]`
+Assigned ID `[errata #21044]`
 
 ### Corrections
 
 ```
 A dissertation on the true age of the world..., by Wallace, Professor
-    MONTH, YEAR  [EBook #76771]
+    August, 2025  [EBook #76771]
 
-
+      Line 3881 (txt), line 6621 (html):
+        to their posterity In the appearance of
+          "posterity" should be followed by a period/full-stop.
 ```
